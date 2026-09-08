@@ -136,7 +136,7 @@ function Hero() {
         </div>
       </div>
       <div className="hero-photo">
-        <img src="/foto.jpg" alt={t.ui.hero.fotoAlt} />
+        <img src={`${import.meta.env.BASE_URL}foto.jpg`} alt={t.ui.hero.fotoAlt} />
       </div>
       <div className="scroll-hint" aria-hidden="true"><span /> {t.ui.hero.explore}</div>
     </section>

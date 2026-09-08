@@ -1,4 +1,5 @@
 const NASCIMENTO = new Date(2006, 10, 27)
+const assetUrl = (path) => `${import.meta.env.BASE_URL}${path}`
 
 function idadeAtual() {
   const hoje = new Date()
@@ -142,11 +143,11 @@ export const conteudo = {
           'Painel administrativo com gestão de usuários e análises de uso',
         ],
         images: [
-          { src: '/origin/logo.png', alt: 'Logo da Origin Health', caption: 'Origin Health, cliente do projeto' },
-          { src: '/origin/01-login.png', alt: 'Tela de entrada da plataforma', caption: 'Tela de entrada da plataforma' },
-          { src: '/origin/Foto%20Time%20Origin%201.JPEG', alt: 'Time do projeto Origin Health', caption: 'Time do projeto' },
+          { src: assetUrl('origin/logo.png'), alt: 'Logo da Origin Health', caption: 'Origin Health, cliente do projeto' },
+          { src: assetUrl('origin/01-login.png'), alt: 'Tela de entrada da plataforma', caption: 'Tela de entrada da plataforma' },
+          { src: assetUrl('origin/Foto%20Time%20Origin%201.JPEG'), alt: 'Time do projeto Origin Health', caption: 'Time do projeto' },
           {
-            src: '/origin/foto-cliente-origin-apresentacao.JPEG',
+            src: assetUrl('origin/foto-cliente-origin-apresentacao.JPEG'),
             alt: 'Apresentação final do projeto Origin Health',
             caption: 'Apresentação final',
             fit: 'contain',
@@ -194,10 +195,10 @@ export const conteudo = {
           'Painel de gestão para professores e coordenação',
         ],
         images: [
-          { src: '/ensina/home.jpg', alt: 'Home do aluno no Ensina+', caption: 'Home do aluno, com acompanhamento de progresso' },
-          { src: '/ensina/login.jpg', alt: 'Tela de login do Ensina+', caption: 'Página de login' },
-          { src: '/ensina/disciplinas.jpg', alt: 'Tela de disciplinas do Ensina+', caption: 'Disciplinas por área de conhecimento' },
-          { src: '/ensina/painel.jpg', alt: 'Painel administrativo do Ensina+', caption: 'Painel administrativo' },
+          { src: assetUrl('ensina/home.jpg'), alt: 'Home do aluno no Ensina+', caption: 'Home do aluno, com acompanhamento de progresso' },
+          { src: assetUrl('ensina/login.jpg'), alt: 'Tela de login do Ensina+', caption: 'Página de login' },
+          { src: assetUrl('ensina/disciplinas.jpg'), alt: 'Tela de disciplinas do Ensina+', caption: 'Disciplinas por área de conhecimento' },
+          { src: assetUrl('ensina/painel.jpg'), alt: 'Painel administrativo do Ensina+', caption: 'Painel administrativo' },
         ],
         tags: ['Laravel', 'Blade', 'Filament', 'MySQL', 'Tailwind'],
         link: 'https://github.com/Luigiverderio/ensina-mais',
@@ -375,11 +376,11 @@ export const conteudo = {
           'Admin panel with user management and usage analytics',
         ],
         images: [
-          { src: '/origin/logo.png', alt: 'Origin Health logo', caption: 'Origin Health, the project client' },
-          { src: '/origin/01-login.png', alt: 'Platform sign-in screen', caption: 'Platform sign-in screen' },
-          { src: '/origin/Foto%20Time%20Origin%201.JPEG', alt: 'Origin Health project team', caption: 'The project team' },
+          { src: assetUrl('origin/logo.png'), alt: 'Origin Health logo', caption: 'Origin Health, the project client' },
+          { src: assetUrl('origin/01-login.png'), alt: 'Platform sign-in screen', caption: 'Platform sign-in screen' },
+          { src: assetUrl('origin/Foto%20Time%20Origin%201.JPEG'), alt: 'Origin Health project team', caption: 'The project team' },
           {
-            src: '/origin/foto-cliente-origin-apresentacao.JPEG',
+            src: assetUrl('origin/foto-cliente-origin-apresentacao.JPEG'),
             alt: 'Final presentation of the Origin Health project',
             caption: 'Final presentation',
             fit: 'contain',
@@ -427,10 +428,10 @@ export const conteudo = {
           'Management panel for teachers and coordinators',
         ],
         images: [
-          { src: '/ensina/home.jpg', alt: 'Ensina+ student home', caption: 'Student home, with progress tracking' },
-          { src: '/ensina/login.jpg', alt: 'Ensina+ login screen', caption: 'Login page' },
-          { src: '/ensina/disciplinas.jpg', alt: 'Ensina+ subjects screen', caption: 'Subjects by field of knowledge' },
-          { src: '/ensina/painel.jpg', alt: 'Ensina+ admin panel', caption: 'Admin panel' },
+          { src: assetUrl('ensina/home.jpg'), alt: 'Ensina+ student home', caption: 'Student home, with progress tracking' },
+          { src: assetUrl('ensina/login.jpg'), alt: 'Ensina+ login screen', caption: 'Login page' },
+          { src: assetUrl('ensina/disciplinas.jpg'), alt: 'Ensina+ subjects screen', caption: 'Subjects by field of knowledge' },
+          { src: assetUrl('ensina/painel.jpg'), alt: 'Ensina+ admin panel', caption: 'Admin panel' },
         ],
         tags: ['Laravel', 'Blade', 'Filament', 'MySQL', 'Tailwind'],
         link: 'https://github.com/Luigiverderio/ensina-mais',
