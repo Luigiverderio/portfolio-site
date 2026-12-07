@@ -126,6 +126,31 @@ export const conteudo = {
 
     projects: [
       {
+        title: 'Auditoria Cidadã dos Ônibus de SP',
+        year: '2026',
+        featured: true,
+        description:
+          'Plataforma pública que coleta a posição de todos os ônibus de São Paulo a cada 30 segundos e mostra se as linhas cumprem a programação oficial. Feita para o gabinete da vereadora Renata Falzoni, em equipe de cinco pessoas, na Sprint 26.2 do Insper.',
+        overview: [
+          'Os dados do transporte de São Paulo já são públicos, mas ficam espalhados e sem histórico. A plataforma grava a posição de toda a frota pela API Olho Vivo da SPTrans, guarda cada versão da programação oficial (GTFS) e cruza as duas coisas para calcular, por linha e em janelas de 15 minutos, quantas viagens foram cumpridas e quantas saíram no horário. O Núcleo de Dados do gabinete da vereadora Renata Falzoni usa esses números na fiscalização do serviço, e o gabinete gostou bastante do resultado.',
+          'Fui o Scrum Master do time. Organizei o quadro com limites de WIP e medi toda semana o WIP, o lead time e o cycle time: foram 131 entregas em três semanas, com lead time mediano de 1,7 dia. As métricas mostraram um gargalo na revisão de código, que chegou a 12 cards na fila, e a conclusão foi colocar mais gente revisando. No código, construí a detecção diária de anomalias nos dados e coloquei a plataforma em produção na AWS.',
+        ],
+        highlights: [
+          'Coleta da posição de toda a frota a cada 30 s, com histórico e dados brutos abertos em Parquet',
+          'Indicadores de cumprimento de viagens e pontualidade por linha, com nível de confiança',
+          'Detecção diária de 9 tipos de anomalia nos dados, calibrada com dados reais',
+          'Deploy na AWS com HTTPS, backup diário com restauração testada e alertas',
+          'Scrum Master: 131 entregas em 3 semanas, com WIP, lead time e cycle time medidos',
+        ],
+        images: [
+          { src: assetUrl('onibus/auditoria-do-dia.jpg'), alt: 'Auditoria de um dia da linha 1036-10, com ICV e IPP', caption: 'Auditoria do dia: cada partida programada conferida' },
+          { src: assetUrl('onibus/mapa-ao-vivo.jpg'), alt: 'Mapa ao vivo com os ônibus da linha 106A-10', caption: 'Mapa ao vivo da frota' },
+          { src: assetUrl('onibus/time.jpg'), alt: 'Time do projeto na apresentação final', caption: 'Time do projeto na apresentação final' },
+        ],
+        tags: ['Python', 'FastAPI', 'PostgreSQL', 'PostGIS', 'React', 'TypeScript', 'AWS', 'Docker'],
+        link: '#',
+      },
+      {
         title: 'Origin Health — dashboard CONITEC',
         year: '2026',
         featured: true,
@@ -358,6 +383,31 @@ export const conteudo = {
     },
 
     projects: [
+      {
+        title: 'Citizen Audit of São Paulo Buses',
+        year: '2026',
+        featured: true,
+        description:
+          "A public platform that records the position of every bus in São Paulo every 30 seconds and shows whether each line keeps to the official schedule. Built for city councillor Renata Falzoni's office by a five-person team during Insper's Sprint 26.2.",
+        overview: [
+          "São Paulo's transport data is already public, but it is scattered and has no history. The platform stores the position of the whole fleet through SPTrans's Olho Vivo API, keeps every version of the official schedule (GTFS) and matches the two to calculate, per line and in 15-minute windows, how many trips were run and how many left on time. The data team in councillor Renata Falzoni's office uses these figures to oversee the service, and the office was very pleased with the result.",
+          'I was the Scrum Master. I set up the board with WIP limits and tracked WIP, lead time and cycle time every week: 131 deliveries in three weeks, with a median lead time of 1.7 days. The metrics exposed a code review bottleneck, with the review queue reaching 12 cards, and the takeaway was to put more people on review. In the code, I built the daily data anomaly detection and deployed the platform to AWS.',
+        ],
+        highlights: [
+          'Fleet positions collected every 30 s, with history and open raw data in Parquet',
+          'Trip completion and punctuality indicators per line, each with a confidence level',
+          'Daily detection of 9 types of data anomaly, calibrated against real data',
+          'AWS deployment with HTTPS, daily backups with a tested restore, and alerts',
+          'Scrum Master: 131 deliveries in 3 weeks, with WIP, lead time and cycle time tracked',
+        ],
+        images: [
+          { src: assetUrl('onibus/auditoria-do-dia.jpg'), alt: 'Daily audit of line 1036-10, with trip completion and punctuality', caption: 'Daily audit: every scheduled departure checked' },
+          { src: assetUrl('onibus/mapa-ao-vivo.jpg'), alt: 'Live map with the buses of line 106A-10', caption: 'Live fleet map' },
+          { src: assetUrl('onibus/time.jpg'), alt: 'Project team at the final presentation', caption: 'The team at the final presentation' },
+        ],
+        tags: ['Python', 'FastAPI', 'PostgreSQL', 'PostGIS', 'React', 'TypeScript', 'AWS', 'Docker'],
+        link: '#',
+      },
       {
         title: 'Origin Health — CONITEC dashboard',
         year: '2026',
